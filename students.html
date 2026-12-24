@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>صفحات طلاب رواد القراءة</title>
+<meta name="claude:search" content="صفحات طلاب مبادرة رواد القراءة: قائمة بأسماء الطلاب الثلاثين مع بحث وتصفية حسب السفير، ولكل طالب صفحة فيها منتجه الفردي والفكرة التي تعلّمها ومنتجات مجموعته في المختبرات الستة. تشبه ملف إنجاز للطالب يمكن مشاركته مع ولي الأمر.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f7fa,#0b1628);--ink:light-dark(#13213a,#e9eef6);--mut:light-dark(#5a677d,#9fb0c8);--card:light-dark(#ffffff,#112240);--tealb:light-dark(#e3f3f3,#12333f);--line:light-dark(#dfe5ee,#22324c);--navy:#13294b;--teal:#1c8c94;--gold:#e2a726}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Tajawal,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.12}
+img{max-width:100%;display:block}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(16px,4vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.models{background:#0c1c36;color:#fff;font-size:14px}
+.models .wrap{display:flex;gap:6px;align-items:center;overflow-x:auto;min-height:48px}
+.models span{flex:none;color:#b9cde3;white-space:nowrap;margin-inline-end:6px}
+.models a{flex:none;color:#fff;text-decoration:none;padding:8px 12px;border-radius:30px;white-space:nowrap;font-weight:700}
+.models a[aria-current]{background:var(--gold);color:#1d1606}
+</style>
+<nav class="models" aria-label="نماذج العرض"><div class="wrap"><span>نماذج العرض:</span><a href="index.html">المعرض</a><a href="students.html" aria-current="page">صفحات الطلاب</a></div></nav>
+
+<style>
+.head{background:var(--navy);color:#fff;padding-block:clamp(28px,4vw,48px)}
+.head .wrap{display:flex;flex-wrap:wrap;gap:16px 30px;align-items:center;justify-content:space-between}
+.head h1{font-size:clamp(34px,4.6vw,52px);font-weight:900}
+.head p{margin:8px 0 0;color:#cfe0f2;max-width:36em}
+.head .lg{display:flex;gap:10px}
+.head .lg img{height:56px;background:#fff;border-radius:12px;padding:6px 10px}
+</style>
+<header class="head"><div class="wrap"><div><h1>صفحات الطلاب</h1><p>لكل طالب صفحة تجمع منتجه الفردي وما صنعه مع مجموعته في المختبرات الستة. يمكن إرسال رابط صفحة الطالب لوليّ أمره.</p></div><div class="lg"><img src="img/rowad.png" alt="شعار رواد القراءة"><img src="img/jeel.png" alt="شعار مدارس جيل القرآن"></div></div></header>
+
+<style>
+#list{padding-block:clamp(24px,4vw,44px)}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.tools input{flex:1 1 240px;min-height:48px;border:2px solid var(--line);background:var(--card);border-radius:12px;padding:8px 14px;font-size:16px}
+.tools button{min-height:48px;border:2px solid var(--line);background:var(--card);border-radius:12px;padding:8px 16px;font-weight:700}
+.tools button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.st{display:grid;grid-template-columns:64px minmax(0,1fr) 70px;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px;text-align:start;text-decoration:none;color:inherit;transition:transform .15s}
+.st:hover{transform:translateY(-2px);box-shadow:0 8px 20px #13294b1a}
+.av{width:64px;height:64px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:26px;color:#fff;background:var(--teal)}
+.av.w{background:#b9861a}
+.st b{display:block;font-size:18px;font-weight:800}
+.st span{display:block;font-size:13.5px;color:var(--mut);line-height:1.4}
+.st img{width:70px;height:88px;object-fit:cover;border-radius:8px}
+.st .av{display:flex;font-size:26px;color:#fff;line-height:1}
+.st .nm{color:#b47d08;font-weight:800}
+.empty{color:var(--mut);padding:20px 0}
+</style>
+<section id="list" class="wrap">
+ <div class="tools"><input id="q" type="search" placeholder="ابحث باسم الطالب أو عنوان المنتج" aria-label="بحث"><button data-a="" aria-pressed="true">الكل</button><button data-a="Y" aria-pressed="false">فريق أ/ ياسر جابر</button><button data-a="A" aria-pressed="false">فريق أ/ أحمد ورسمة</button></div>
+ <div class="people" id="people"></div>
+</section>
+
+<style>
+#page{padding-block:clamp(20px,3vw,36px) 50px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;margin-bottom:18px}
+.bar a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none;font-weight:700}
+.prof{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(18px,3vw,36px);background:var(--card);border-radius:22px;padding:clamp(16px,3vw,32px);border:1px solid var(--line)}
+.prof .media{background:#0c1c36;border-radius:14px;overflow:hidden;display:flex;justify-content:center}
+.prof .media img,.prof .media video{width:100%;max-height:80vh;object-fit:contain;background:#0c1c36}
+.prof .av{width:84px;height:84px;font-size:34px;margin-bottom:12px}
+.prof h2{font-size:clamp(32px,4vw,48px);font-weight:900}
+.prof .amb{color:var(--teal);font-weight:800;font-size:18px;margin-top:6px}
+.prof .nomr{display:inline-block;background:var(--gold);color:#1d1606;font-weight:800;padding:4px 12px;border-radius:20px;margin-top:10px}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;margin:18px 0}
+.facts dt{color:var(--mut)}.facts dd{margin:0;font-weight:700}
+.quote{background:var(--tealb);border-radius:16px;padding:16px 18px;font-size:19px;font-weight:700;line-height:1.6}
+.quote small{display:block;font-size:14px;font-weight:600;color:var(--mut);margin-bottom:4px}
+.open{margin-top:14px;min-height:46px;border:0;background:var(--navy);color:#fff;border-radius:12px;padding:8px 18px;font-weight:800}
+h3.sub{font-size:clamp(24px,3vw,32px);font-weight:900;margin:clamp(28px,4vw,44px) 0 6px}
+p.sub{margin:0 0 16px;color:var(--mut)}
+.labs{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}
+.lc{border:0;padding:0;background:var(--card);border-radius:14px;overflow:hidden;text-align:start;outline:1px solid var(--line)}
+.lc img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.lc div{padding:10px 12px}
+.lc small{color:var(--teal);font-weight:800;display:block}
+.lc b{display:block;font-size:16px;line-height:1.3}
+.lc span{font-size:13px;color:var(--mut)}
+.mates{display:flex;flex-wrap:wrap;gap:8px}
+.mates a{background:var(--card);border:1px solid var(--line);border-radius:30px;padding:6px 14px;color:inherit;text-decoration:none;font-weight:700}
+@media(max-width:780px){.prof{grid-template-columns:minmax(0,1fr)}}
+[hidden]{display:none!important}
+</style>
+<section id="page" class="wrap" hidden></section>
+
+<style>
+footer{background:#0c1c36;color:#b9cde3;text-align:center;padding:28px 16px;font-size:14px}
+footer img{background:#fff;border-radius:12px;padding:8px 14px;width:min(720px,100%);margin:0 auto 14px}
+</style>
+<footer><img src="img/partners.png" alt="شعارات الجهات الشريكة">مبادرة رواد القراءة · مدارس جيل القرآن الأهلية · بإشراف أ/ ياسر جابر وأ/ أحمد ورسمة</footer>
+
+<script src="shared.js"></script>
+<script>
+{
+const {Y,A,G,LABS,ORD,IND,NOM,esc,ifile,GN,groupOf}=window.GAL;
+const st={q:'',a:''};
+const av=r=>`<span class="av${r[3]===A?' w':''}">${esc(r[2][0])}</span>`;
+function drawList(){
+ const q=st.q.trim();
+ const rows=IND.filter(r=>(!st.a||r[3]===(st.a==='Y'?Y:A))&&(!q||r[2].includes(q)||r[4].includes(q)));
+ document.getElementById('people').innerHTML=rows.length?rows.map(r=>`<a class="st" href="#s-${r[0]}">${av(r)}<div><b>${esc(r[2])}</b><span>${esc(r[3])}</span><span>${esc(r[4])}${NOM.includes(r[0])?' · <span class="nm" style="display:inline">مرشّح</span>':''}</span></div><img loading="lazy" src="img/${ifile(r)}-t.jpg" alt=""></a>`).join(''):'<p class="empty">لا يوجد طالب بهذا الاسم.</p>';
+}
+document.getElementById('q').addEventListener('input',e=>{st.q=e.target.value;drawList()});
+document.querySelectorAll('.tools button').forEach(b=>b.addEventListener('click',()=>{st.a=b.dataset.a;document.querySelectorAll('.tools button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawList()}));
+drawList();
+
+const page=document.getElementById('page'),list=document.getElementById('list');
+function showStudent(n){
+ const r=IND[n-1];if(!r){page.hidden=true;list.hidden=false;return}
+ const g=groupOf(r[2]),amb=r[3];
+ const prev=IND[(n+28)%30],next=IND[n%30];
+ const media=r[9]?`<video controls playsinline preload="metadata" poster="img/${ifile(r)}-t.jpg" src="vid/${ifile(r)}.mp4"></video>`:`<img src="img/${ifile(r)}.jpg" alt="${esc(r[4])}">`;
+ page.innerHTML=`<div class="bar"><a href="#">← كل الطلاب</a><span style="display:flex;gap:8px"><a href="#s-${prev[0]}">→ ${esc(prev[2])}</a><a href="#s-${next[0]}">${esc(next[2])} ←</a></span></div>
+ <article class="prof"><div>${av(r)}<h2>${esc(r[2])}</h2><div class="amb">السفير: ${esc(amb)} · المجموعة ${GN[+g[1]-1]}</div>${NOM.includes(r[0])?'<span class="nomr">منتجه مرشّح من المدرسة</span>':''}
+ <dl class="facts"><dt>المنتج الفردي</dt><dd>${esc(r[4])}</dd><dt>نوعه</dt><dd>${esc(r[5])}</dd><dt>النص</dt><dd>${esc(r[6])}</dd><dt>الجمهور</dt><dd>${esc(r[8])}</dd></dl>
+ <div class="quote"><small>الفكرة التي تعلّمها</small>${esc(r[7])}</div>
+ <button class="open" data-k="I${r[0]}">افتح المنتج بحجم كبير</button></div>
+ <div class="media">${media}</div></article>
+ <h3 class="sub">مع مجموعته في المختبرات الستة</h3><p class="sub">منتج أثر جماعي من كل مختبر شارك فيه ${esc(r[2])} مع زملائه.</p>
+ <div class="labs">${LABS.map((l,i)=>{const p=l.p.find(p=>p[0]===g);return `<button class="lc" data-k="L${i+1}-${g}"><img loading="lazy" src="img/${p[4][0]}-t.jpg" alt="${esc(p[1])}"><div><small>المختبر ${ORD[i]}</small><b>${esc(p[1])}</b><span>${esc(p[2])} · ${esc(p[3])}</span></div></button>`}).join('')}</div>
+ <h3 class="sub">زملاؤه في المجموعة</h3><div class="mates">${G[g].filter(m=>m!==r[2]).map(m=>{const x=IND.find(z=>z[2]===m);return `<a href="#s-${x[0]}">${esc(m)}</a>`}).join('')}</div>`;
+ list.hidden=true;page.hidden=false;scrollTo(0,0);
+}
+function route(){const m=/^#s-(\d{1,2})$/.exec(location.hash);if(m)showStudent(+m[1]);else{page.hidden=true;list.hidden=false}}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>

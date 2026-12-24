@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>معرض منتجات الأثر</title>
+<meta name="claude:search" content="معرض إلكتروني لمنتجات الأثر في مبادرة رواد القراءة بمدارس جيل القرآن الأهلية. يعرض منتجات المختبرات الستة كل مختبر على حدة، ثم ثلاثين منتجًا فرديًا باسم كل طالب وسفيره، مع المنتجات المرشحة من المدرسة. صفحة بألوان كحلية وفيروزية وذهبية، فيها بطاقات صور وفيديوهات تُفتح في عارض كبير.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=Amiri:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1628);--ink:light-dark(#13213a,#e9eef6);--mut:light-dark(#5a677d,#9fb0c8);--navy:#13294b;--deep:#0c1c36;--teal:#1c8c94;--tealb:light-dark(#e3f3f3,#12333f);--gold:#e2a726;--line:light-dark(#e3e8ef,#22324c);--card:light-dark(#ffffff,#112240)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.15;margin:0}
+img{max-width:100%;display:block}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(16px,4vw)}
+.band{padding-block:clamp(36px,5vw,72px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.models{background:#081428;color:#fff;font-size:14px}
+.models .wrap{display:flex;gap:6px;align-items:center;overflow-x:auto;min-height:44px}
+.models span{flex:none;color:#b9cde3;white-space:nowrap;margin-inline-end:6px}
+.models a{flex:none;color:#fff;text-decoration:none;padding:7px 12px;border-radius:30px;white-space:nowrap;font-weight:700}
+.models a[aria-current]{background:var(--gold);color:#1d1606}
+</style>
+<nav class="models" aria-label="نماذج العرض"><div class="wrap"><span>نماذج العرض:</span><a href="index.html" aria-current="page">المعرض</a><a href="students.html">صفحات الطلاب</a></div></nav>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:var(--deep);color:#fff;border-bottom:1px solid #ffffff1a}
+.top .wrap{display:flex;align-items:center;gap:14px;height:60px}
+.top b{font-weight:800;font-size:17px;white-space:nowrap}
+.top nav{margin-inline-start:auto;display:flex;gap:4px;overflow-x:auto}
+.top nav a{flex:none;color:#cfe0f2;text-decoration:none;font-weight:700;font-size:15px;padding:10px 12px;border-radius:10px;white-space:nowrap}
+.top nav a:hover{background:#ffffff14;color:#fff}
+@media(max-width:560px){.top b{display:none}.top nav{margin-inline-start:0}}
+</style>
+<header class="top"><div class="wrap"><b>رواد القراءة · معرض الأثر</b>
+<nav aria-label="أقسام المعرض"><a href="#nominated">المرشّحة</a><a href="#labs">المختبرات</a><a href="#individual">المنتجات الفردية</a></nav></div></header>
+
+<style>
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -10% -55% auto;width:70vw;height:70vw;max-width:900px;max-height:900px;border-radius:50%;background:radial-gradient(circle,#1c8c9455,transparent 65%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center;padding-block:clamp(32px,5vw,64px)}
+.logos{display:flex;gap:10px;margin-bottom:22px}
+.logos span{background:#fff;border-radius:14px;padding:8px 12px;display:flex;align-items:center}
+.logos img{height:58px;width:auto}
+.hero h1{font-size:clamp(38px,5.6vw,62px);font-weight:900;line-height:1.05}
+.hero .sub{font-size:clamp(17px,1.8vw,20px);color:#cfe0f2;margin:14px 0 26px;max-width:34em}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:560px}
+.stats div{border-top:2px solid #ffffff33;padding-top:8px}
+.stats b{display:block;font-size:clamp(26px,3vw,38px);font-weight:900;color:#fff;line-height:1.1}
+.stats span{font-size:14px;color:#b9cde3}
+.fan{position:relative;height:clamp(300px,38vw,470px)}
+.fan img{position:absolute;width:44%;aspect-ratio:4/5;object-fit:cover;border-radius:12px;box-shadow:0 18px 40px #0008;border:5px solid #fff;background:#fff}
+.fan img:nth-child(1){right:2%;top:12%;transform:rotate(7deg)}
+.fan img:nth-child(2){right:28%;top:0;transform:rotate(-3deg);z-index:2}
+.fan img:nth-child(3){left:2%;top:14%;transform:rotate(-9deg);z-index:1}
+.fan img:nth-child(4){right:16%;top:40%;width:36%;transform:rotate(4deg);z-index:3}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.fan{height:clamp(260px,62vw,420px)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="hero">
+<div class="wrap">
+ <div>
+  <div class="logos"><span><img src="img/rowad.png" alt="شعار مبادرة رواد القراءة"></span><span><img src="img/jeel.png" alt="شعار مدارس جيل القرآن"></span></div>
+  <h1>معرض منتجات الأثر</h1>
+  <p class="sub">ما صنعه طلاب مبادرة «رواد القراءة» في مدارس جيل القرآن الأهلية بعد كل نص قرؤوه: بطاقات ومقالات ورسائل وخرائط وفيديوهات، من القراءة إلى الأثر.</p>
+  <div class="stats"><div><b>6</b><span>مختبرات قراءة</span></div><div><b>36</b><span>منتجًا جماعيًا</span></div><div><b>30</b><span>منتجًا فرديًا</span></div><div><b>2</b><span>سفيرا قراءة</span></div></div>
+ </div>
+ <div class="fan" aria-hidden="true">
+  <img src="img/l6-j1-lawhat-alrihlat-t.jpg" alt=""><img src="img/i-04-muhab-sulaiman-t.jpg" alt=""><img src="img/l4-w3-shajarat-alazama-t.jpg" alt=""><img src="img/i-26-aseel-mohammed-t.jpg" alt="">
+ </div>
+</div>
+</section>
+
+<style>
+.sec-h{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:10px 24px;margin-bottom:24px}
+.sec-h h2{font-size:clamp(30px,3.6vw,44px);font-weight:900}
+.sec-h p{margin:6px 0 0;color:var(--mut);max-width:40em}
+.nom{background:var(--tealb)}
+.nomg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,2.5vw,28px)}
+.nc{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);background:var(--card);border-radius:20px;overflow:hidden;box-shadow:0 10px 30px #13294b1f;border:0;padding:0;text-align:start;color:inherit}
+.nc .ph{position:relative;background:#0c1c36}
+.nc .ph img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.nc .tx{padding:clamp(16px,2.2vw,26px);display:flex;flex-direction:column;gap:6px}
+.ribbon{align-self:flex-start;background:var(--gold);color:#1d1606;font-weight:800;font-size:14px;padding:5px 12px;border-radius:30px}
+.nc h3{font-size:clamp(22px,2.4vw,30px);font-weight:900;margin-top:6px}
+.nc .who{font-size:19px;font-weight:800;color:var(--teal)}
+.nc .meta{color:var(--mut);font-size:15px}
+.nc .idea{margin-top:auto;padding-top:10px;border-top:1px solid var(--line);font-size:16px}
+.play{position:absolute;inset:0;margin:auto;width:66px;height:66px;border-radius:50%;background:#ffffffe6;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px #0006}
+.play::after{content:"";border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent var(--navy);margin-left:5px}
+@media(max-width:900px){.nomg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.nc{grid-template-columns:minmax(0,1fr)}.nc .ph img{aspect-ratio:16/12}}
+</style>
+<section id="nominated" class="band nom"><div class="wrap">
+ <div class="sec-h"><div><h2>منتجات مرشّحة من المدرسة</h2><p>اختارت المدرسة هذين المنتجين الفرديين لتمثيلها في المبادرة.</p></div></div>
+ <div class="nomg" id="nomg"></div>
+</div></section>
+
+<style>
+.labs{background:var(--bg)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:22px;scroll-snap-type:x mandatory}
+.tabs button{flex:none;scroll-snap-align:start;border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:10px 18px;min-height:48px;font-weight:800;font-size:16px;text-align:start;line-height:1.25}
+.tabs button small{display:block;font-weight:500;font-size:13px;color:var(--mut)}
+.tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.tabs button[aria-selected=true] small{color:#b9cde3}
+.labhead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center;background:var(--navy);color:#fff;border-radius:20px;padding:clamp(18px,2.5vw,28px);margin-bottom:26px}
+.labhead .n{font-size:clamp(60px,8vw,96px);font-weight:900;line-height:.9;color:var(--gold)}
+.labhead h3{font-size:clamp(24px,2.8vw,34px);font-weight:900}
+.texts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.texts span{background:#ffffff1a;border-radius:30px;padding:6px 14px;font-size:15px;font-weight:700}
+.amb{margin:0 0 12px;font-size:20px;font-weight:900;display:flex;align-items:center;gap:10px}
+.amb::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--teal)}
+.amb.w::before{background:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;margin-bottom:30px}
+.pc{border:0;padding:0;background:var(--card);color:inherit;text-align:start;border-radius:16px;overflow:hidden;box-shadow:0 4px 18px #13294b14;outline:1px solid var(--line);display:flex;flex-direction:column;transition:transform .15s}
+.pc:hover{transform:translateY(-3px)}
+.pc .ph{position:relative;background:#e9edf3}
+.pc .ph img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.pc .ph .play{width:54px;height:54px}
+.badge{position:absolute;top:10px;inset-inline-start:10px;background:#0c1c36d9;color:#fff;font-size:13px;font-weight:700;padding:3px 10px;border-radius:20px}
+.pc .nomb{position:absolute;bottom:10px;inset-inline-start:10px;background:var(--gold);color:#1d1606;font-size:13px;font-weight:800;padding:3px 10px;border-radius:20px}
+.pc .tx{padding:12px 14px 14px;display:flex;flex-direction:column;gap:3px;flex:1}
+.pc h4{margin:0;font-size:18px;font-weight:800;line-height:1.3}
+.pc .who{font-size:15px;font-weight:700;color:var(--teal)}
+.pc .meta{font-size:13.5px;color:var(--mut)}
+</style>
+<section id="labs" class="band labs"><div class="wrap">
+ <div class="sec-h"><div><h2>منتجات المختبرات</h2><p>في كل مختبر قرأ الطلاب نصين، ثم صنعت كل مجموعة منتج أثر. لكل سفير ثلاث مجموعات.</p></div></div>
+ <div class="tabs" role="tablist" id="tabs" aria-label="المختبرات"></div>
+ <div id="lab"></div>
+</div></section>
+
+<style>
+.ind{background:var(--tealb)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{border:2px solid var(--line);background:var(--card);color:var(--ink);border-radius:30px;padding:8px 16px;min-height:44px;font-weight:700;font-size:15px}
+.filters button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.filters .sep{width:1px;background:var(--line);margin-inline:4px}
+.count{color:var(--mut);font-size:15px;margin:-10px 0 16px}
+</style>
+<section id="individual" class="band ind"><div class="wrap">
+ <div class="sec-h"><div><h2>المنتجات الفردية</h2><p>ثلاثون منتجًا، لكل طالب منتج باسمه مبني على أحد نصوص المبادرة، مع اسم السفير الذي يتبعه.</p></div></div>
+ <div class="filters" id="filters"></div>
+ <p class="count" id="count"></p>
+ <div class="grid" id="igrid"></div>
+</div></section>
+
+<style>
+footer{background:var(--deep);color:#b9cde3;padding-block:32px;font-size:15px}
+footer .wrap{display:flex;flex-direction:column;gap:18px;align-items:center;text-align:center}
+footer .pt{background:#fff;border-radius:14px;padding:10px 16px;width:min(760px,100%)}
+</style>
+<footer><div class="wrap"><img class="pt" src="img/partners.png" alt="شعارات الجهات الشريكة في المبادرة"><div>مبادرة رواد القراءة · مدارس جيل القرآن الأهلية · بإشراف سفيرَي القراءة أ/ ياسر جابر وأ/ أحمد ورسمة</div></div></footer>
+
+<style>
+dialog{border:0;padding:0;border-radius:20px;width:min(1100px,96vw);max-height:94vh;background:var(--card);color:var(--ink);overflow:hidden}
+dialog::backdrop{background:#050c18d0}
+.dv{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);max-height:94vh}
+.dv .media{background:#0c1c36;display:flex;flex-direction:column;align-items:center;gap:10px;overflow:auto;padding:14px;max-height:94vh}
+.dv .media img{max-height:none;width:100%;height:auto;border-radius:8px}
+.dv .media video{width:100%;max-height:88vh;border-radius:8px;background:#000}
+.dv .info{padding:clamp(18px,2.5vw,30px);overflow:auto;display:flex;flex-direction:column;gap:12px}
+.dv h3{font-size:clamp(22px,2.6vw,30px);font-weight:900}
+.dv dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 14px;font-size:16px}
+.dv dt{color:var(--mut)}
+.dv dd{margin:0;font-weight:700}
+.dv .idea{background:var(--tealb);border-radius:14px;padding:14px 16px;font-size:17px}
+.x{position:absolute;top:10px;inset-inline-end:10px;width:44px;height:44px;border-radius:50%;border:0;background:#ffffffe6;color:#13294b;font-size:26px;line-height:1;z-index:3}
+@media(max-width:760px){.dv{grid-template-columns:minmax(0,1fr);overflow:auto}.dv .media{max-height:none}}
+</style>
+<dialog id="dlg" aria-label="عرض المنتج"><button class="x" id="x" aria-label="إغلاق">×</button><div class="dv"><div class="media" id="dm"></div><div class="info" id="di"></div></div></dialog>
+
+<script>
+{
+const Y='أ/ ياسر جابر',A='أ/ أحمد ورسمة';
+const G={j1:['أحمد الأحمدي','حسن الجدعاني','فهد الشيخ','مهاب سليمان','يزن الحبيشي'],j2:['حمزة الخطيب','محمد الثبيتي','عبدالرحمن المالكي','خلف العمري','عمر الزهراني'],j3:['زهير دوبح','عبدالعزيز السلمي','رائد عصام','ماهر عبدالرحمن','ناصر المالكي'],w1:['منصور القرني','معاذ المالكي','مساعد الزهراني','فارس السلمي','عقيل الشيخي'],w2:['محمد عسيري','تركي الزهراني','عبدالله السلمي','بتال الزبالي','مهند الشيخ'],w3:['أصيل محمد','أواب عماد','جلال السلمي','عبدالإله المالكي','عمر الشيخ']};
+// [group, title, type, text, files, video]
+const LABS=[
+ {t:['اسم الله الرحيم','أصحاب القرية'],p:[
+  ['j1','من النص إلى الأثر','خريطة','أصحاب القرية',['l1-06-min-alnass-ila-alathar']],
+  ['j2','رسالة إلى حكماء القرية','رسالة','أصحاب القرية',['l1-07-risala-hukama-alqarya']],
+  ['j3','فكرة في دقيقة: الرحيم','فيديو','اسم الله الرحيم',['l1-03-fikra-fi-daqiqa-alraheem'],1],
+  ['w1','قرأتُ فتغيّر قراري','بطاقة','اسم الله الرحيم',['l1-01-qara2tu-fataghayyar-qarari']],
+  ['w2','أصحاب القرية','فيديو رسوم متحركة','أصحاب القرية',['l1-05-rusum-mutaharrika-ashab-alqarya'],1],
+  ['w3','ارحموا من في الأرض','مطوية','اسم الله الرحيم',['l1-02-matwiya-irhamu-1','l1-02-matwiya-irhamu-2']]]},
+ {t:['كلكم راعٍ: المسؤولية أمانة','من سنّ سنة حسنة'],p:[
+  ['j1','يوم طالب مسؤول','فيديو','كلكم راع',['l2-j1-fidyo-yawm-talib-mas2ul'],1],
+  ['j2','لماذا لا نلقي اللوم على غيرنا؟','مقال','كلكم راع',['l2-j2-maqal-la-nulqi-allawm']],
+  ['j3','إلى صاحب الصُّرّة','رسالة','من سن سنة حسنة',['l2-j3-risala-ila-alansari']],
+  ['w1','عقد التزام: أنا راعٍ','بطاقة','كلكم راع',['l2-w1-aqd-iltizam']],
+  ['w2','دوائر رعيتي','خريطة','كلكم راع',['l2-w2-dawair-ra3iyyati']],
+  ['w3','السنة الحسنة في حياتنا اليوم','مقال','من سن سنة حسنة',['l2-w3-taqrir-alsunna-alhasana']]]},
+ {t:['حب الوطن عمل ومسؤولية','قد سمع الله: اسم الله السميع'],p:[
+  ['j1','جواز المواطن المسؤول','بطاقة','حب الوطن',['l3-j1-jawaz-almuwatin']],
+  ['j2','السميع.. ثلاثة أسماء لا تخلط بينها','مقال','اسم الله السميع',['l3-j2-maqal-thalathat-asmaa']],
+  ['j3','لماذا يرانا العالم من خلال سلوكنا؟','مقال','حب الوطن',['l3-j3-maqal-majallat-rihla']],
+  ['w1','من بيتي.. إلى العالم','خريطة','حب الوطن',['l3-w1-min-bayti-ila-alalam']],
+  ['w2','يوم في حياة مقعد','فيديو رسوم متحركة','حب الوطن',['l3-w2-rusum-yawm-fi-hayat-maq3ad'],1],
+  ['w3','ولو كانت همسة..','بطاقة','اسم الله السميع',['l3-w3-mawjat-alsawt']]]},
+ {t:['اسم الله الرقيب','اسم الله العظيم'],p:[
+  ['j1','من 146 كلمة إلى 23','مقال','الرقيب والعظيم',['l4-j1-min-146-ila-23-1','l4-j1-min-146-ila-23-2']],
+  ['j2','60 ثانية في قاعة الاختبار','فيديو','اسم الله الرقيب',['l4-j2-60-thaniya-fi-qaat-alikhtibar'],1],
+  ['j3','مسار الرقيب','خريطة','اسم الله الرقيب',['l4-j3-masar-alraqib']],
+  ['w1','طمأنينة الركوع','بطاقة','اسم الله العظيم',['l4-w1-tumaninat-alrukoo']],
+  ['w2','حجم الأشياء','فيديو','اسم الله العظيم',['l4-w2-hajm-alashyaa'],1],
+  ['w3','شجرة العظمة','خريطة','اسم الله العظيم',['l4-w3-shajarat-alazama']]]},
+ {t:['اسم الله الملك','يوم التأسيس: جذور راسخة'],p:[
+  ['j1','قبل أن أتباهى','بطاقة','اسم الله الملك',['l5-j1-qabla-an-atabaha']],
+  ['j2','ثلاثة قرون','مقال','يوم التأسيس',['l5-j2-thalathat-qurun']],
+  ['j3','من الدرعية إلى الرياض','فيديو','يوم التأسيس',['l5-j3-min-aldiriyah-ila-alriyadh'],1],
+  ['w1','طبقات الجذور','خريطة','يوم التأسيس',['l5-w1-tabaqat-aljuthur']],
+  ['w2','إلى نفسي','رسالة','اسم الله الملك',['l5-w2-ila-nafsi']],
+  ['w3','مُلك يزول ومُلك يدوم','مقال','اسم الله الملك',['l5-w3-mulk-yazul-wa-mulk-yadum']]]},
+ {t:['منجزات بلادي','الوقت رأس مالك'],p:[
+  ['j1','لوحة الرحلات','خريطة','منجزات بلادي',['l6-j1-lawhat-alrihlat']],
+  ['j2','من 2016 إلى 2034','مقال','منجزات بلادي',['l6-j2-min-2016-ila-2034']],
+  ['j3','86400 ثانية','فيديو','الوقت رأس مالك',['l6-j3-86400-thaniya'],1],
+  ['w1','تقرير وقت الشاشة','بطاقة','الوقت رأس مالك',['l6-w1-taqrir-waqt-alshasha']],
+  ['w2','منجز في دقيقة','فيديو','منجزات بلادي',['l6-w2-munjaz-fi-daqiqa'],1],
+  ['w3','كشف حساب','مقال','الوقت رأس مالك',['l6-w3-kashf-hisab']]]}
+];
+const ORD=['الأول','الثاني','الثالث','الرابع','الخامس','السادس'];
+// [no, file, student, ambassador, title, type, text, idea, audience, video]
+const IND=[
+ [1,'ahmed-alahmadi','أحمد الأحمدي',Y,'لماذا نحب أوطاننا؟','فيديو','حب الوطن','حب الوطن فطرة أحبها النبي ﷺ، وصدقه أفعال صغيرة نلتزم بها كل يوم.','زملائي الطلاب',1],
+ [2,'hasan-aljadani','حسن الجدعاني',Y,'ارحموا من في الأرض','بطاقة','اسم الله الرحيم','من أراد رحمة الله فليرحم من حوله.','زملائي الطلاب'],
+ [3,'fahd-alsheikh','فهد الشيخ',Y,'خطاب تسليم','رسالة','من سن سنة حسنة','العادة الحسنة التي أبدؤها يبقى أجرها لي ما دام غيري يعمل بها بعدي.','المجتمع المدرسي'],
+ [4,'muhab-sulaiman','مهاب سليمان',Y,'دليل الزائر 2030','مقال','منجزات وطني','منجزات الوطن ثمرة تخطيط وعمل، ودوري أن أحافظ عليها وأضيف إليها.','المجتمع العام'],
+ [5,'yazan-alhubaishi','يزن الحبيشي',Y,'من الشكوى إلى الفرج','خريطة','اسم الله السميع','الله يسمع شكواي ودعائي مهما خفي، فلا أشكو همّي إلا إليه.','زملائي الطلاب'],
+ [6,'hamza-alkhatib','حمزة الخطيب',Y,'مرآة حمزة','بطاقة','الوقت رأس مالك','الوقت هو العمر، ومن نظّمه بقرارات صغيرة كل يوم وجد فيه البركة.','زملائي الطلاب'],
+ [7,'mohammed-althubaiti','محمد الثبيتي',Y,'مدرسة بلا رُعاة','فيديو','كلكم راع','كل فرد مسؤول عمّا تحت يده، ولا يصلح المكان إذا قال كل واحد: «ليس شأني».','المجتمع المدرسي',1],
+ [8,'abdulrahman-almalki','عبدالرحمن المالكي',Y,'أسبوع مع الرقيب','مقال','اسم الله الرقيب','استحضار أن الله يراني يغيّر تصرفاتي في الخلوة قبل العلن.','زملائي الطلاب'],
+ [9,'khalaf-alomari','خلف العمري',Y,'إلى جدي الذي حكى لي عن الدرعية','رسالة','يوم التأسيس','يوم التأسيس يذكّرنا بجذور بلادنا منذ 1727م، وواجبنا أن نحفظ حكايتها ونورّثها.','أفراد الأسرة'],
+ [10,'omar-alzahrani','عمر الزهراني',Y,'بوصلة التعظيم','خريطة','اسم الله العظيم','من عرف عظمة الله عظّم صلاته ومصحفه ومسجده واستحيا من معصيته.','زملائي الطلاب'],
+ [11,'zuhair-dawbah','زهير دوبح',Y,'الحل الثالث','فيديو','أصحاب القرية','الحكمة أن نعالج المشكلة من مصدرها، لا أن نسكت عنها ولا أن نهدم كل شيء.','المجتمع العام',1],
+ [12,'abdulaziz-alsulami','عبدالعزيز السلمي',Y,'لوحة سماوية في غرفتي','بطاقة','اسم الله العظيم','التأمل في سعة السماء وكثرة النجوم يدلني على عظمة خالقها.','زملائي الطلاب'],
+ [13,'raed-essam','رائد عصام',Y,'وصفة اليوم المبارك','مقال','الوقت رأس مالك','اليوم المبارك يُصنع بخطة مسبقة، والبدء بالأهم، والبعد عمّا يضيّع الوقت.','زملائي الطلاب'],
+ [14,'maher-abdulrahman','ماهر عبدالرحمن',Y,'إلى أمي التي تدعو لي في الليل','رسالة','اسم الله السميع','الدعاء الخفي مسموع عند الله، فأحرص أن يكون لساني بالخير دائمًا.','أفراد الأسرة'],
+ [15,'nasser-almalki','ناصر المالكي',Y,'سُلّم المُنجَز','خريطة','منجزات وطني','المنجز لا يأتي صدفة، بل بحلم ثم خطة ثم عمل ثم محافظة.','زملائي الطلاب'],
+ [16,'mansour-alqarni','منصور القرني',A,'أين ملوك الأرض؟','فيديو','اسم الله الملك','كل مُلك في الأرض يزول، والمُلك الدائم الكامل لله وحده.','المجتمع العام',1],
+ [17,'muadh-almalki','معاذ المالكي',A,'حجرٌ واحد يُسقط مئة','بطاقة','من سن سنة حسنة','عمل حسن واحد أبدؤه قد يتبعه كثيرون، ويصلني أجرهم جميعًا.','زملائي الطلاب'],
+ [18,'musaed-alzahrani','مساعد الزهراني',A,'الرحمة في 24 ساعة داخل مدرستي','مقال','اسم الله الرحيم','الرحمة أفعال صغيرة صامتة حولنا كل يوم، والراحمون يرحمهم الرحمن.','المجتمع المدرسي'],
+ [19,'fares-alsulami','فارس السلمي',A,'مخطط القرار','خريطة','اسم الله الرقيب','سلوكي لا يتغير بوجود الناس أو غيابهم لأن الله يراني دائمًا.','زملائي الطلاب'],
+ [20,'aqeel-alshekhi','عقيل الشيخي',A,'رسالة وداع إلى جوالي','رسالة','الوقت رأس مالك','ساعات الجوال تُحسب من عمري، فأضع له حدودًا تحفظ وقتي.','زملائي الطلاب'],
+ [21,'mohammed-asiri','محمد عسيري',A,'قد سمع الله','فيديو','اسم الله السميع','الله وسع سمعه الأصوات، فلا يوجد همس أخفى من أن يسمعه.','المجتمع العام',1],
+ [22,'turki-alzahrani','تركي الزهراني',A,'ورقة طوابع: حكاية التأسيس','بطاقة','يوم التأسيس','التأسيس جذور نحافظ عليها، وكل واحد منا غصن يكمل الحكاية.','المجتمع المدرسي'],
+ [23,'abdullah-alsulami','عبدالله السلمي',A,'قطرة واحدة','مقال','أصحاب القرية','التلوث يبدأ صغيرًا ثم لا يُستدرك، فالعلاج الحكيم يكون عند المصدر.','زملائي الطلاب'],
+ [24,'battal-alzubali','بتال الزبالي',A,'إلى عامل النظافة في حيّنا','رسالة','حب الوطن','حب الوطن أفعال يومية، ومنها شكر من يخدمه والحفاظ على نظافته.','المجتمع العام'],
+ [25,'muhannad-alsheikh','مهند الشيخ',A,'القضية: من المسؤول؟','خريطة','كلكم راع','المسؤولية على الجميع، كلٌّ في حدود رعيته، ولا أحد خارجها.','المجتمع المدرسي'],
+ [26,'aseel-mohammed','أصيل محمد',A,'من رسمة إلى قطار','فيديو','منجزات وطني','منجزات وطني لم تأتِ مصادفة، بل بتخطيط وعمل وصبر سنوات.','زملائي الطلاب',1],
+ [27,'awab-emad','أواب عماد',A,'حبة رمل','بطاقة','اسم الله العظيم','إذا كانت المخلوقات الصغيرة بهذا الإتقان، فكيف بعظمة خالقها؟','المجتمع العام'],
+ [28,'jalal-alsulami','جلال السلمي',A,'5 أسئلة عن اسم الله الملك','مقال','اسم الله الملك','ما أملكه أمانة من الملك الحق، فلا أتكبّر به وأستعمله فيما يرضيه.','زملائي الطلاب'],
+ [29,'abdulilah-almalki','عبدالإله المالكي',A,'إلى صاحب الحساب المستعار','رسالة','اسم الله الرقيب','الحساب المستعار يخفيني عن الناس لا عن الله، وكل كلمة أكتبها مسجّلة.','المجتمع العام'],
+ [30,'omar-alsheikh','عمر الشيخ',A,'دوائر في الماء','خريطة','من سن سنة حسنة','أثر العادة الحسنة يتسع كدوائر الماء من نفسي إلى أسرتي ومدرستي ومن بعدي.','المجتمع المدرسي']
+];
+const NOM=[26,4];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const pad=n=>String(n).padStart(2,'0');
+const ifile=r=>'i-'+pad(r[0])+'-'+r[1];
+
+// lab tabs
+const tabs=document.getElementById('tabs'),lab=document.getElementById('lab');
+tabs.innerHTML=LABS.map((l,i)=>`<button role="tab" id="tab${i+1}" aria-selected="false" data-i="${i}">المختبر ${ORD[i]}<small>${esc(l.t[0])}</small></button>`).join('');
+const card=(o)=>`<button class="pc" data-k="${o.k}">
+ <div class="ph"><img loading="lazy" src="img/${o.thumb}-t.jpg" alt="${esc(o.title)}"><span class="badge">${esc(o.type)}</span>${o.v?'<span class="play"></span>':''}${o.nom?'<span class="nomb">مرشّح من المدرسة</span>':''}</div>
+ <div class="tx"><h4>${esc(o.title)}</h4><span class="who">${esc(o.who)}</span><span class="meta">${esc(o.meta)}</span></div></button>`;
+const REG={};
+LABS.forEach((l,i)=>l.p.forEach((p,j)=>{const k=`L${i+1}-${p[0]}`;REG[k]={kind:'lab',lab:i,g:p[0],title:p[1],type:p[2],text:p[3],files:p[4],v:!!p[5]}}));
+IND.forEach(r=>{REG['I'+r[0]]={kind:'ind',r,title:r[4],type:r[5],text:r[6],files:[ifile(r)],v:!!r[9]}});
+function showLab(i,push){
+ [...tabs.children].forEach((b,j)=>b.setAttribute('aria-selected',j===i));
+ const l=LABS[i];
+ const part=(pre,amb,cls)=>`<h4 class="amb ${cls}">فريق السفير ${amb}</h4><div class="grid">${l.p.filter(p=>p[0][0]===pre).map(p=>{const o=REG[`L${i+1}-${p[0]}`];return card({k:`L${i+1}-${p[0]}`,thumb:p[4][0],title:p[1],type:p[2],v:o.v,who:'المجموعة '+['الأولى','الثانية','الثالثة'][+p[0][1]-1],meta:'نص: '+p[3]+(p[4].length>1?' · صفحتان':'')})}).join('')}</div>`;
+ lab.innerHTML=`<div class="labhead"><div class="n">${i+1}</div><div><h3>المختبر ${ORD[i]}</h3><div class="texts">${l.t.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></div>`+part('j',Y,'j')+part('w',A,'w');
+ if(push){try{history.replaceState(null,'','#lab-'+(i+1))}catch(e){}}
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showLab(+b.dataset.i,true)});
+tabs.addEventListener('keydown',e=>{const cur=[...tabs.children].findIndex(b=>b.getAttribute('aria-selected')==='true');if(e.key==='ArrowLeft'||e.key==='ArrowRight'){const n=(cur+(e.key==='ArrowLeft'?1:-1)+6)%6;showLab(n,true);tabs.children[n].focus();tabs.children[n].scrollIntoView({block:'nearest',inline:'nearest'})}});
+
+// nominated
+document.getElementById('nomg').innerHTML=NOM.map(n=>{const r=IND[n-1];return `<button class="nc" data-k="I${n}"><div class="ph"><img src="img/${ifile(r)}-t.jpg" alt="${esc(r[4])}">${r[9]?'<span class="play"></span>':''}</div>
+ <div class="tx"><span class="ribbon">مرشّح من المدرسة</span><h3>${esc(r[4])}</h3><span class="who">${esc(r[2])}</span><span class="meta">السفير: ${esc(r[3])} · ${esc(r[5])} · نص: ${esc(r[6])}</span><p class="idea">${esc(r[7])}</p></div></button>`}).join('');
+
+// individual
+const st={amb:'',type:''};
+const types=[...new Set(IND.map(r=>r[5]))];
+const filters=document.getElementById('filters');
+filters.innerHTML=[['amb','','الكل'],['amb',Y,'فريق '+Y],['amb',A,'فريق '+A]].map(([f,v,t])=>`<button data-f="${f}" data-v="${esc(v)}" aria-pressed="${v===''}">${esc(t)}</button>`).join('')+'<span class="sep"></span>'+[['type','','كل الأنواع'],...types.map(t=>['type',t,t])].map(([f,v,t])=>`<button data-f="${f}" data-v="${esc(v)}" aria-pressed="${v===''}">${esc(t)}</button>`).join('');
+function drawInd(){
+ const rows=IND.filter(r=>(!st.amb||r[3]===st.amb)&&(!st.type||r[5]===st.type));
+ document.getElementById('count').textContent=rows.length+' منتجًا';
+ document.getElementById('igrid').innerHTML=rows.map(r=>card({k:'I'+r[0],thumb:ifile(r),title:r[4],type:r[5],v:!!r[9],nom:NOM.includes(r[0]),who:r[2],meta:'السفير: '+r[3]+' · نص: '+r[6]})).join('');
+}
+filters.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st[b.dataset.f]=b.dataset.v;filters.querySelectorAll(`[data-f="${b.dataset.f}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));drawInd()});
+drawInd();
+
+// viewer
+const dlg=document.getElementById('dlg'),dm=document.getElementById('dm'),di=document.getElementById('di');
+function openK(k){
+ const o=REG[k];if(!o)return;
+ dm.innerHTML=o.v?`<video controls playsinline preload="metadata" poster="img/${o.files[0]}-t.jpg" src="vid/${o.files[0]}.mp4"></video>`:o.files.map(f=>`<img src="img/${f}.jpg" alt="${esc(o.title)}">`).join('');
+ let dl;
+ if(o.kind==='lab'){const amb=o.g[0]==='j'?Y:A;dl=[['المختبر',ORD[o.lab]],['السفير',amb],['المجموعة',['الأولى','الثانية','الثالثة'][+o.g[1]-1]],['الطلاب',G[o.g].join('، ')],['نوع المنتج',o.type],['النص',o.text]];di.innerHTML=`<span class="ribbon" style="background:var(--tealb);color:var(--teal)">منتج جماعي</span><h3>${esc(o.title)}</h3><dl>${dl.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>`}
+ else{const r=o.r;dl=[['الطالب',r[2]],['السفير',r[3]],['نوع المنتج',r[5]],['النص',r[6]],['الجمهور',r[8]]];di.innerHTML=`${NOM.includes(r[0])?'<span class="ribbon">مرشّح من المدرسة</span>':''}<h3>${esc(r[4])}</h3><dl>${dl.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl><p class="idea"><b>الفكرة التي تعلّمها:</b> ${esc(r[7])}</p>`}
+ dlg.showModal();
+}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b)openK(b.dataset.k)});
+const closeD=()=>{const v=dm.querySelector('video');if(v)v.pause();dlg.close()};
+document.getElementById('x').addEventListener('click',closeD);
+dlg.addEventListener('click',e=>{if(e.target===dlg)closeD()});
+dlg.addEventListener('close',()=>{const v=dm.querySelector('video');if(v)v.pause();dm.innerHTML=''});
+
+const m=/^#lab-([1-6])$/.exec(location.hash);
+showLab(m?+m[1]-1:0,false);
+addEventListener('hashchange',()=>{const m=/^#lab-([1-6])$/.exec(location.hash);if(m)showLab(+m[1]-1,false)});
+
+addEventListener('claude:export',e=>{const rows=[];LABS.forEach((l,i)=>l.p.forEach(p=>rows.push({'القسم':'المختبر '+ORD[i],'العنوان':p[1],'النوع':p[2],'النص':p[3],'السفير':p[0][0]==='j'?Y:A,'الطلاب':G[p[0]].join('، ')})));IND.forEach(r=>rows.push({'القسم':'المنتجات الفردية','العنوان':r[4],'النوع':r[5],'النص':r[6],'السفير':r[3],'الطلاب':r[2]}));e.detail.setRows('#individual',rows)});
+}
+</script>
+</body>
+</html>
