@@ -126,6 +126,20 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 </div></section>
 
 <style>
+.ambblock+.ambblock{margin-top:clamp(36px,5vw,60px)}
+.ambh{font-size:clamp(24px,3vw,34px);font-weight:900;display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.ambh::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--teal)}
+.ambblock.w .ambh::before{background:var(--gold)}
+.jump{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
+.jump a{color:var(--ink);text-decoration:none;border:2px solid var(--line);background:var(--card);border-radius:30px;padding:6px 14px;font-weight:700;font-size:14px}
+.jump a:hover{border-color:var(--teal)}
+.labrow{scroll-margin-top:150px}
+.labrow .labhead{margin:0 0 16px;padding:14px 20px;grid-template-columns:auto minmax(0,1fr)}
+.labrow .labhead .n{font-size:clamp(44px,5vw,64px)}
+.labrow .labhead h3{font-size:clamp(20px,2.2vw,26px)}
+.grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:760px){.grid.g3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.grid.g3{grid-template-columns:minmax(0,1fr)}}
 .tabgrp{margin-bottom:14px}
 .tabgrp h4{margin:0 0 8px;font-size:15px;color:var(--mut);font-weight:800;display:flex;align-items:center;gap:8px}
 .tabgrp h4::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--teal)}
@@ -158,8 +172,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 .pc .idea b{display:block;font-size:12.5px;color:var(--teal)}
 </style>
 <section id="labs" class="band"><div class="wrap">
- <div class="sec-h"><div><h2>المختبرات الاثنا عشر</h2><p>لكل سفير ستة مختبرات مستقلة: المختبرات 1–6 لفريق أ/ ياسر جابر، و7–12 لفريق أ/ أحمد ورسمة. في كل مختبر نصّان، وثلاثة منتجات أثر لمجموعات السفير الثلاث.</p></div></div>
- <div id="tabs"></div>
+ <div class="sec-h"><div><h2>المختبرات الاثنا عشر</h2><p>لكل سفير ستة مختبرات مستقلة: المختبرات 1–6 لفريق أ/ ياسر جابر، و7–12 لفريق أ/ أحمد ورسمة. في كل مختبر نصّان، وثلاثة منتجات أثر لمجموعات السفير الثلاث، مرتبة مختبرًا تحت مختبر.</p></div></div>
  <div id="lab"></div>
 </div></section>
 
@@ -196,21 +209,10 @@ document.getElementById('ambs').innerHTML=[['j',Y,''],['w',A,' w']].map(([t,amb,
  <div class="nums"><div><b>6</b><span>مختبرات</span></div><div><b>3</b><span>مجموعات</span></div><div><b>18</b><span>منتجًا جماعيًا</span></div><div><b>15</b><span>منتجًا فرديًا</span></div></div>
  <div class="labs-l">${LABS.map((l,i)=>`<a href="#lab-${labNo(i,t)}">مختبر ${labNo(i,t)}</a>`).join('')}</div></article>`).join('');
 
-// lab tabs: 12 = 6 per ambassador
-const tabsEl=document.getElementById('tabs'),lab=document.getElementById('lab');
-const LIST=[];['j','w'].forEach(t=>LABS.forEach((l,i)=>LIST.push({n:labNo(i,t),i,t})));
-tabsEl.innerHTML=[['j',Y,''],['w',A,' w']].map(([t,amb,cls])=>`<div class="tabgrp${cls}"><h4>مختبرات ${esc(amb)}</h4><div class="tabs" role="tablist" aria-label="مختبرات ${esc(amb)}">${LIST.filter(x=>x.t===t).map(x=>`<button role="tab" aria-selected="false" data-n="${x.n}">مختبر ${x.n}<small>${esc(LABS[x.i].t.join(' · '))}</small></button>`).join('')}</div></div>`).join('');
-const btns=[...tabsEl.querySelectorAll('button')];
-function showLab(n,push){
- const x=LIST.find(z=>z.n===n);if(!x)return;
- btns.forEach(b=>b.setAttribute('aria-selected',+b.dataset.n===n));
- const l=LABS[x.i],amb=x.t==='j'?Y:A;
- lab.innerHTML=`<div class="labhead${x.t==='w'?' w':''}"><div class="n">${n}</div><div><h3>مختبر القراءة ${n}</h3><div class="by">السفير: ${esc(amb)}</div><div class="texts">${l.t.map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></div>
- <div class="grid">${l.p.filter(p=>p[0][0]===x.t).map(p=>{const k=`L${x.i+1}-${p[0]}`;return card({k,thumb:p[4][0],title:p[1],type:p[2],v:!!p[5],lab:1,idea:IDEAS[k],who:'المجموعة '+GN[+p[0][1]-1]+': '+G[p[0]].join('، '),meta:'نص: '+p[3]+(p[4].length>1?' · صفحتان':'')})}).join('')}</div>`;
- if(push){try{history.replaceState(null,'','#lab-'+n)}catch(e){}}
-}
-tabsEl.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showLab(+b.dataset.n,true)});
-tabsEl.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;const cur=btns.findIndex(b=>b.getAttribute('aria-selected')==='true');const nx=(cur+(e.key==='ArrowLeft'?1:-1)+12)%12;showLab(+btns[nx].dataset.n,true);btns[nx].focus();btns[nx].scrollIntoView({block:'nearest',inline:'nearest'})});
+// labs: each ambassador's 6 labs stacked, 3 products per row
+const labsEl=document.getElementById('lab');
+labsEl.innerHTML=[['j',Y,''],['w',A,' w']].map(([t,amb,cls])=>`<div class="ambblock${cls}"><h3 class="ambh">مختبرات ${esc(amb)}</h3><div class="jump">${LABS.map((l,i)=>`<a href="#lab-${labNo(i,t)}">مختبر ${labNo(i,t)}</a>`).join('')}</div>${LABS.map((l,i)=>{const n=labNo(i,t);return `<section class="labrow" id="lab-${n}"><div class="labhead${t==='w'?' w':''}"><div class="n">${n}</div><div><h3>مختبر القراءة ${n}</h3><div class="by">السفير: ${esc(amb)}</div><div class="texts">${l.t.map(x=>`<span>${esc(x)}</span>`).join('')}</div></div></div>
+ <div class="grid g3">${l.p.filter(p=>p[0][0]===t).map(p=>{const k=`L${i+1}-${p[0]}`;return card({k,thumb:p[4][0],title:p[1],type:p[2],v:!!p[5],lab:1,idea:IDEAS[k],who:'المجموعة '+GN[+p[0][1]-1]+': '+G[p[0]].join('، '),meta:'نص: '+p[3]+(p[4].length>1?' · صفحتان':'')})}).join('')}</div></section>`}).join('')}</div>`).join('');
 
 // nominated
 document.getElementById('nomg').innerHTML=NOM.map(n=>{const r=IND[n-1];return `<button class="nc" data-k="I${n}"><div class="ph"><img src="img/${ifile(r)}-t.jpg" alt="${esc(r[4])}">${r[9]?'<span class="play"></span>':''}</div>
@@ -229,9 +231,6 @@ function drawInd(){
 filters.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;st[b.dataset.f]=b.dataset.v;filters.querySelectorAll(`[data-f="${b.dataset.f}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));drawInd()});
 drawInd();
 
-const route=()=>{const m=/^#lab-(\d{1,2})$/.exec(location.hash);if(m&&+m[1]>=1&&+m[1]<=12){showLab(+m[1],false);return true}return false};
-if(!route())showLab(1,false);
-addEventListener('hashchange',()=>{if(route())document.getElementById('labs').scrollIntoView()});
 }
 </script>
 </body>
