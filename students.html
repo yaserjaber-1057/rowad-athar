@@ -129,7 +129,7 @@ function showStudent(n){
  <button class="open" data-k="I${r[0]}">افتح المنتج بحجم كبير</button></div>
  <div class="media">${media}</div></article>
  <h3 class="sub">مع مجموعته في مختبرات سفيره الستة</h3><p class="sub">منتج أثر جماعي من كل مختبر شارك فيه ${esc(r[2])} مع زملائه.</p>
- <div class="labs">${LABS.map((l,i)=>{const p=l.p.find(p=>p[0]===g);return `<button class="lc" data-k="L${i+1}-${g}"><img loading="lazy" src="img/${p[4][0]}-t.jpg" alt="${esc(p[1])}"><div><small>مختبر القراءة ${labNo(i,g)}</small><b>${esc(p[1])}</b><span>${esc(p[2])} · ${esc(p[3])}</span></div></button>`}).join('')}</div>
+ <div class="labs">${LABS.map((l,i)=>{const p=l.p.find(p=>p[0]===g);return `<button class="lc" data-k="L${i+1}-${g}"><img loading="lazy" src="img/${p[4][0]}-t.jpg" alt="${esc(p[1])}"><div><small>المختبر ${labNo(i,g)}</small><b>${esc(p[1])}</b><span>${esc(p[2])} · ${esc(p[3])}</span></div></button>`}).join('')}</div>
  <h3 class="sub">زملاؤه في المجموعة</h3><div class="mates">${G[g].filter(m=>m!==r[2]).map(m=>{const x=IND.find(z=>z[2]===m);return `<a href="#s-${x[0]}">${esc(m)}</a>`}).join('')}</div>`;
  list.hidden=true;page.hidden=false;scrollTo(0,0);
 }

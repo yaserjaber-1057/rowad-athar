@@ -118,7 +118,7 @@ const IDEAS={
 'L6-w1':'وقت الشاشة يُحسب من عمري، فأضع لنفسي حدًّا.',
 'L6-w2':'منجزات وطني صنعها التخطيط والعمل، ومنجزي القادم يبدأ مني.',
 'L6-w3':'وقتي رصيد يُستثمر أو يُهدر، وسأُسأل عنه.'};
-const labNo=(i,g)=>g[0]==='j'?i+1:i+7;
+const labNo=(i,g)=>i+1;
 
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
@@ -154,7 +154,7 @@ function openK(k){
  const o=REG[k];if(!o)return;lastK=k;
  dm.innerHTML=o.v?`<video controls playsinline preload="metadata" poster="img/${o.files[0]}-t.jpg" src="vid/${o.files[0]}.mp4"></video>`:o.files.map(f=>`<img class="zi" src="img/${f}.jpg" alt="${esc(o.title)}" title="اضغط للتكبير">`).join('')+(o.files.length?'<p class="zh">اضغط على الصورة لتكبيرها</p>':'');
  let dl;
- if(o.kind==='lab'){const amb=o.g[0]==='j'?Y:A;dl=[['المختبر','مختبر القراءة '+labNo(o.lab,o.g)],['السفير',amb],['المجموعة',GN[+o.g[1]-1]],['الطلاب',G[o.g].join('، ')],['نوع المنتج',o.type],['النص',o.text]];di.innerHTML=`<span class="ribbon" style="background:#e3f3f3;color:#1c8c94">منتج جماعي</span><h3>${esc(o.title)}</h3><dl>${dl.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl><p class="idea"><b>الفكرة التي تعلّمناها:</b> ${esc(o.idea)}</p>`}
+ if(o.kind==='lab'){const amb=o.g[0]==='j'?Y:A;dl=[['المختبر','المختبر '+labNo(o.lab,o.g)+' من مختبرات السفير'],['السفير',amb],['المجموعة',GN[+o.g[1]-1]],['الطلاب',G[o.g].join('، ')],['نوع المنتج',o.type],['النص',o.text]];di.innerHTML=`<span class="ribbon" style="background:#e3f3f3;color:#1c8c94">منتج جماعي</span><h3>${esc(o.title)}</h3><dl>${dl.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl><p class="idea"><b>الفكرة التي تعلّمناها:</b> ${esc(o.idea)}</p>`}
  else{const r=o.r;dl=[['الطالب',r[2]],['السفير',r[3]],['نوع المنتج',r[5]],['النص',r[6]],['الجمهور',r[8]]];di.innerHTML=`${NOM.includes(r[0])?'<span class="ribbon">مرشّح من المدرسة</span>':''}<h3>${esc(r[4])}</h3><dl>${dl.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl><p class="idea"><b>الفكرة التي تعلّمها:</b> ${esc(r[7])}</p>`}
  dlg.showModal();
 }
@@ -179,6 +179,6 @@ const closeD=()=>{dlg.close()};
 document.getElementById('x').addEventListener('click',closeD);
 dlg.addEventListener('click',e=>{if(e.target===dlg)closeD()});
 dlg.addEventListener('close',()=>{const v=dm.querySelector('video');if(v)v.pause();dm.innerHTML=''});
-addEventListener('claude:export',e=>{const rows=[];LABS.forEach((l,i)=>l.p.forEach(p=>rows.push({'القسم':'مختبر القراءة '+labNo(i,p[0]),'العنوان':p[1],'النوع':p[2],'النص':p[3],'السفير':p[0][0]==='j'?Y:A,'الطلاب':G[p[0]].join('، ')})));IND.forEach(r=>rows.push({'القسم':'المنتجات الفردية','العنوان':r[4],'النوع':r[5],'النص':r[6],'السفير':r[3],'الطلاب':r[2]}));e.detail.setRows('main',rows)});
+addEventListener('claude:export',e=>{const rows=[];LABS.forEach((l,i)=>l.p.forEach(p=>rows.push({'القسم':'المختبر '+labNo(i,p[0])+' · '+(p[0][0]==='j'?Y:A),'العنوان':p[1],'النوع':p[2],'النص':p[3],'السفير':p[0][0]==='j'?Y:A,'الطلاب':G[p[0]].join('، ')})));IND.forEach(r=>rows.push({'القسم':'المنتجات الفردية','العنوان':r[4],'النوع':r[5],'النص':r[6],'السفير':r[3],'الطلاب':r[2]}));e.detail.setRows('main',rows)});
 window.GAL={Y,A,G,LABS,ORD,IND,NOM,IDEAS,labNo,esc,pad,ifile,REG,GN,groupOf,openK};
 })();
