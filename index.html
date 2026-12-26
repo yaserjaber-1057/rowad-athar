@@ -12,7 +12,7 @@
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1628);--ink:light-dark(#13213a,#e9eef6);--mut:light-dark(#5a677d,#9fb0c8);--navy:#13294b;--deep:#0c1c36;--teal:#1c8c94;--tealb:light-dark(#e3f3f3,#12333f);--gold:#e2a726;--line:light-dark(#e3e8ef,#22324c);--card:light-dark(#ffffff,#112240)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:150px;scroll-behavior:smooth}
+html{scroll-padding-top:200px;scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Tajawal,"Segoe UI",Tahoma,sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.15;margin:0}
 img{max-width:100%;display:block}
@@ -28,17 +28,18 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 <style>
 .top{position:sticky;top:0;z-index:20;box-shadow:0 4px 18px #0c1c3622}
 .sponsors{background:#fff;border-bottom:1px solid #e3e8ef}
-.sponsors .wrap{display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,22px);padding-block:6px}
-.sponsors .own{height:clamp(40px,5vw,54px);width:auto}
-.sponsors .pt{height:clamp(30px,4.4vw,50px);width:auto;max-width:min(760px,62vw);object-fit:contain}
+.sponsors .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px clamp(12px,2vw,26px);padding-block:8px}
+.sponsors .own{height:clamp(48px,6vw,78px);width:auto}
+.sponsors .pt{height:clamp(30px,4.6vw,62px);width:auto;max-width:100%;object-fit:contain}
 .sponsors .sep{width:1px;align-self:stretch;background:#e3e8ef}
+@media(max-width:900px){.sponsors .sep{display:none}.sponsors .pt{height:auto;width:100%}}
 .bar{background:var(--deep);color:#fff}
 .bar .wrap{display:flex;align-items:center;gap:14px;height:48px}
 .bar b{font-weight:800;font-size:16px;white-space:nowrap}
 .bar nav{margin-inline-start:auto;display:flex;gap:4px;overflow-x:auto}
 .bar nav a{flex:none;color:#cfe0f2;text-decoration:none;font-weight:700;font-size:15px;padding:8px 12px;border-radius:10px;white-space:nowrap}
 .bar nav a:hover{background:#ffffff14;color:#fff}
-@media(max-width:600px){.bar b{display:none}.bar nav{margin-inline-start:0}.sponsors .own{height:34px}.sponsors .pt{max-width:58vw}}
+@media(max-width:600px){.bar b{display:none}.bar nav{margin-inline-start:0}.sponsors .own{height:44px}}
 </style>
 <header class="top">
  <div class="sponsors"><div class="wrap"><img class="own" src="img/rowad.png" alt="مبادرة رواد القراءة"><img class="own" src="img/jeel.png" alt="مدارس جيل القرآن الأهلية"><span class="sep"></span><img class="pt" src="img/partners.png" alt="شعارات الجهات المانحة والراعية للبرنامج"></div></div>
@@ -143,7 +144,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 @media(max-width:860px){.picker{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:420px){.picker small{display:none}}
 .ambblock+.ambblock{margin-top:clamp(36px,5vw,60px)}
-.ambblock{scroll-margin-top:150px}
+.ambblock{scroll-margin-top:200px}
 .ambh{font-size:clamp(24px,3vw,34px);font-weight:900;display:flex;align-items:center;gap:10px;margin-bottom:10px}
 .ambh::before{content:"";width:16px;height:16px;border-radius:50%;background:var(--teal)}
 .ambblock.w .ambh::before{background:var(--gold)}
