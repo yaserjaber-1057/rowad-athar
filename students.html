@@ -22,6 +22,13 @@ button{cursor:pointer}
 </style>
 </head>
 <body>
+<style>
+.spons{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid #e3e8ef;box-shadow:0 4px 18px #0c1c3622}
+.spons .wrap{display:flex;align-items:center;justify-content:center;gap:clamp(10px,2vw,22px);padding-block:6px}
+.spons .own{height:clamp(34px,5vw,54px);width:auto}
+.spons .pt{height:clamp(30px,4.4vw,50px);width:auto;max-width:min(760px,58vw);object-fit:contain}
+</style>
+<div class="spons"><div class="wrap"><img class="own" src="img/rowad.png" alt="مبادرة رواد القراءة"><img class="own" src="img/jeel.png" alt="مدارس جيل القرآن الأهلية"><img class="pt" src="img/partners.png" alt="شعارات الجهات المانحة والراعية للبرنامج"></div></div>
 
 <style>
 .head{background:var(--navy);color:#fff;padding-block:clamp(28px,4vw,48px)}
@@ -31,7 +38,7 @@ button{cursor:pointer}
 .head .lg{display:flex;gap:10px}
 .head .lg img{height:56px;background:#fff;border-radius:12px;padding:6px 10px}
 </style>
-<header class="head"><div class="wrap"><div><h1>صفحات الطلاب</h1><p>لكل طالب صفحة تجمع منتجه الفردي وما صنعه مع مجموعته في المختبرات الستة. يمكن إرسال رابط صفحة الطالب لوليّ أمره.</p></div><div class="lg"><img src="img/rowad.png" alt="شعار رواد القراءة"><img src="img/jeel.png" alt="شعار مدارس جيل القرآن"></div></div></header>
+<header class="head"><div class="wrap"><div><h1>صفحات الطلاب</h1><p>لكل طالب صفحة تجمع منتجه الفردي وما صنعه مع مجموعته في المختبرات الستة. يمكن إرسال رابط صفحة الطالب لوليّ أمره.</p></div></div></header>
 
 <style>
 #list{padding-block:clamp(24px,4vw,44px)}
@@ -92,12 +99,12 @@ p.sub{margin:0 0 16px;color:var(--mut)}
 footer{background:#0c1c36;color:#b9cde3;text-align:center;padding:28px 16px;font-size:14px}
 footer img{background:#fff;border-radius:12px;padding:8px 14px;width:min(720px,100%);margin:0 auto 14px}
 </style>
-<footer><img src="img/partners.png" alt="شعارات الجهات الشريكة">مبادرة رواد القراءة · مدارس جيل القرآن الأهلية · بإشراف أ/ ياسر جابر وأ/ أحمد ورسمة</footer>
+<footer>أثر سفراء القراءة · مبادرة رواد القراءة · مدارس جيل القرآن الأهلية · بإشراف أ/ ياسر جابر وأ/ أحمد ورسمة</footer>
 
 <script src="shared.js"></script>
 <script>
 {
-const {Y,A,G,LABS,ORD,IND,NOM,esc,ifile,GN,groupOf}=window.GAL;
+const {Y,A,G,LABS,ORD,IND,NOM,IDEAS,labNo,esc,ifile,GN,groupOf}=window.GAL;
 const st={q:'',a:''};
 const av=r=>`<span class="av${r[3]===A?' w':''}">${esc(r[2][0])}</span>`;
 function drawList(){
@@ -121,8 +128,8 @@ function showStudent(n){
  <div class="quote"><small>الفكرة التي تعلّمها</small>${esc(r[7])}</div>
  <button class="open" data-k="I${r[0]}">افتح المنتج بحجم كبير</button></div>
  <div class="media">${media}</div></article>
- <h3 class="sub">مع مجموعته في المختبرات الستة</h3><p class="sub">منتج أثر جماعي من كل مختبر شارك فيه ${esc(r[2])} مع زملائه.</p>
- <div class="labs">${LABS.map((l,i)=>{const p=l.p.find(p=>p[0]===g);return `<button class="lc" data-k="L${i+1}-${g}"><img loading="lazy" src="img/${p[4][0]}-t.jpg" alt="${esc(p[1])}"><div><small>المختبر ${ORD[i]}</small><b>${esc(p[1])}</b><span>${esc(p[2])} · ${esc(p[3])}</span></div></button>`}).join('')}</div>
+ <h3 class="sub">مع مجموعته في مختبرات سفيره الستة</h3><p class="sub">منتج أثر جماعي من كل مختبر شارك فيه ${esc(r[2])} مع زملائه.</p>
+ <div class="labs">${LABS.map((l,i)=>{const p=l.p.find(p=>p[0]===g);return `<button class="lc" data-k="L${i+1}-${g}"><img loading="lazy" src="img/${p[4][0]}-t.jpg" alt="${esc(p[1])}"><div><small>مختبر القراءة ${labNo(i,g)}</small><b>${esc(p[1])}</b><span>${esc(p[2])} · ${esc(p[3])}</span></div></button>`}).join('')}</div>
  <h3 class="sub">زملاؤه في المجموعة</h3><div class="mates">${G[g].filter(m=>m!==r[2]).map(m=>{const x=IND.find(z=>z[2]===m);return `<a href="#s-${x[0]}">${esc(m)}</a>`}).join('')}</div>`;
  list.hidden=true;page.hidden=false;scrollTo(0,0);
 }

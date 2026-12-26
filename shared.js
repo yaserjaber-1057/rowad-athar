@@ -81,13 +81,52 @@ const IND=[
  [30,'omar-alsheikh','عمر الشيخ',A,'دوائر في الماء','خريطة','من سن سنة حسنة','أثر العادة الحسنة يتسع كدوائر الماء من نفسي إلى أسرتي ومدرستي ومن بعدي.','المجتمع المدرسي']
 ];
 const NOM=[26,4];
+const IDEAS={
+'L1-j1':'المشكلة تُحل بالحكمة من مصدرها، فلا نسكت عن الضرر ولا نهدم كل شيء.',
+'L1-j2':'الرأي الحكيم يعالج الضرر ويحفظ مصالح الناس في الوقت نفسه.',
+'L1-j3':'رحمة الله وسعت كل شيء، ومن أراد رحمته فليرحم من حوله.',
+'L1-w1':'الرحمة قرار أتخذه كل يوم مع أهلي وزملائي ومن هو أضعف مني.',
+'L1-w2':'التلوث الصغير يكبر حتى يفسد الحياة، والحل في التعاون والتفكير الحكيم.',
+'L1-w3':'«الراحمون يرحمهم الرحمن»، فالرحمة بالناس والحيوان طريق إلى رحمة الله.',
+'L2-j1':'الطالب المسؤول يعترف بخطئه ويصلحه بدل أن يلقي اللوم على غيره.',
+'L2-j2':'تحمّل المسؤولية يبني الثقة، وإلقاء اللوم على الآخرين يهدمها.',
+'L2-j3':'مبادرة واحدة صادقة قد تفتح باب الخير لكثيرين من بعدها.',
+'L2-w1':'كل واحد منا راعٍ ومسؤول عما تحت يده، وأنا ألتزم برعيتي.',
+'L2-w2':'مسؤوليتي تبدأ بنفسي، ثم تتسع إلى أسرتي ومدرستي ومجتمعي.',
+'L2-w3':'السنة الحسنة ممكنة اليوم بأفعال بسيطة يقتدي بنا فيها غيرنا.',
+'L3-j1':'المواطنة الحقيقية سلوك يومي في احترام النظام والممتلكات العامة.',
+'L3-j2':'الله السميع يسمع كل صوت، ولكل اسم من أسمائه أثر في سلوكي.',
+'L3-j3':'سلوك كل واحد منا صورة لوطنه أمام العالم.',
+'L3-w1':'حب الوطن يبدأ من بيتي ثم مدرستي وحيّي، حتى يصل أثره إلى العالم.',
+'L3-w2':'المحافظة على الممتلكات العامة جزء من حب الوطن.',
+'L3-w3':'الله يسمع حتى الهمسة، فأختار كلماتي بعناية.',
+'L4-j1':'التلخيص يعلّمني التمييز بين الفكرة الأساسية والتفاصيل التي يمكن حذفها.',
+'L4-j2':'الأمانة في غياب المراقب تأتي من استحضار أن الله يراني.',
+'L4-j3':'مراقبة الله تتحول إلى سلوكيات أثبت عليها كل يوم.',
+'L4-w1':'من استشعر عظمة الله اطمأن في ركوعه وقال «سبحان ربي العظيم» بقلبه.',
+'L4-w2':'كلما تأملت اتساع الكون أدركت عظمة خالقه.',
+'L4-w3':'معرفة عظمة الله جذرٌ يثمر تعظيم شعائره في حياتي.',
+'L5-j1':'ما أملكه عارية مؤقتة من الملك الحق، فلا أتكبّر به.',
+'L5-j2':'بلادنا جذورها ثلاثة قرون من البناء، ويوم التأسيس غير اليوم الوطني.',
+'L5-j3':'بدأت الدولة السعودية من الدرعية عام 1727م وامتدت حتى توحيد المملكة.',
+'L5-w1':'تاريخ التأسيس جذور عميقة يقوم عليها حاضرنا.',
+'L5-w2':'كل مُلك في الدنيا يزول، والملك الحقيقي لله وحده.',
+'L5-w3':'ملك البشر ناقص ومؤقت، وملك الله كامل دائم.',
+'L6-j1':'كل منجز لوطني محطة في رحلة، ورحلتي أنا تبدأ بإتقان عملي.',
+'L6-j2':'المنجزات لم تأتِ مصادفة، بل هي ثمرة تخطيط وعمل وطموح.',
+'L6-j3':'في اليوم 86400 ثانية، وكل ثانية رأس مال إن ضاعت لا تعود.',
+'L6-w1':'وقت الشاشة يُحسب من عمري، فأضع لنفسي حدًّا.',
+'L6-w2':'منجزات وطني صنعها التخطيط والعمل، ومنجزي القادم يبدأ مني.',
+'L6-w3':'وقتي رصيد يُستثمر أو يُهدر، وسأُسأل عنه.'};
+const labNo=(i,g)=>g[0]==='j'?i+1:i+7;
+
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pad=n=>String(n).padStart(2,'0');
 const ifile=r=>'i-'+pad(r[0])+'-'+r[1];
 
 
 const REG={};
-LABS.forEach((l,i)=>l.p.forEach(p=>{REG[`L${i+1}-${p[0]}`]={kind:'lab',lab:i,g:p[0],title:p[1],type:p[2],text:p[3],files:p[4],v:!!p[5]}}));
+LABS.forEach((l,i)=>l.p.forEach(p=>{REG[`L${i+1}-${p[0]}`]={kind:'lab',lab:i,g:p[0],title:p[1],type:p[2],text:p[3],files:p[4],v:!!p[5],idea:IDEAS[`L${i+1}-${p[0]}`]}}));
 IND.forEach(r=>{REG['I'+r[0]]={kind:'ind',r,title:r[4],type:r[5],text:r[6],files:[ifile(r)],v:!!r[9]}});
 const GN=['الأولى','الثانية','الثالثة'];
 const groupOf=name=>Object.keys(G).find(k=>G[k].includes(name));
@@ -110,19 +149,36 @@ dialog::backdrop{background:#050c18d0}
 document.head.appendChild(st);
 document.body.insertAdjacentHTML('beforeend','<dialog id="dlg" aria-label="عرض المنتج"><button class="x" id="x" aria-label="إغلاق">×</button><div class="dv"><div class="media" id="dm"></div><div class="info" id="di"></div></div></dialog>');
 const dlg=document.getElementById('dlg'),dm=document.getElementById('dm'),di=document.getElementById('di');
+let lastK=null;
 function openK(k){
- const o=REG[k];if(!o)return;
- dm.innerHTML=o.v?`<video controls playsinline preload="metadata" poster="img/${o.files[0]}-t.jpg" src="vid/${o.files[0]}.mp4"></video>`:o.files.map(f=>`<img src="img/${f}.jpg" alt="${esc(o.title)}">`).join('');
+ const o=REG[k];if(!o)return;lastK=k;
+ dm.innerHTML=o.v?`<video controls playsinline preload="metadata" poster="img/${o.files[0]}-t.jpg" src="vid/${o.files[0]}.mp4"></video>`:o.files.map(f=>`<img class="zi" src="img/${f}.jpg" alt="${esc(o.title)}" title="اضغط للتكبير">`).join('')+(o.files.length?'<p class="zh">اضغط على الصورة لتكبيرها</p>':'');
  let dl;
- if(o.kind==='lab'){const amb=o.g[0]==='j'?Y:A;dl=[['المختبر',ORD[o.lab]],['السفير',amb],['المجموعة',GN[+o.g[1]-1]],['الطلاب',G[o.g].join('، ')],['نوع المنتج',o.type],['النص',o.text]];di.innerHTML=`<span class="ribbon" style="background:#e3f3f3;color:#1c8c94">منتج جماعي</span><h3>${esc(o.title)}</h3><dl>${dl.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>`}
+ if(o.kind==='lab'){const amb=o.g[0]==='j'?Y:A;dl=[['المختبر','مختبر القراءة '+labNo(o.lab,o.g)],['السفير',amb],['المجموعة',GN[+o.g[1]-1]],['الطلاب',G[o.g].join('، ')],['نوع المنتج',o.type],['النص',o.text]];di.innerHTML=`<span class="ribbon" style="background:#e3f3f3;color:#1c8c94">منتج جماعي</span><h3>${esc(o.title)}</h3><dl>${dl.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl><p class="idea"><b>الفكرة التي تعلّمناها:</b> ${esc(o.idea)}</p>`}
  else{const r=o.r;dl=[['الطالب',r[2]],['السفير',r[3]],['نوع المنتج',r[5]],['النص',r[6]],['الجمهور',r[8]]];di.innerHTML=`${NOM.includes(r[0])?'<span class="ribbon">مرشّح من المدرسة</span>':''}<h3>${esc(r[4])}</h3><dl>${dl.map(([a,b])=>`<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl><p class="idea"><b>الفكرة التي تعلّمها:</b> ${esc(r[7])}</p>`}
  dlg.showModal();
 }
+
+const zst=document.createElement('style');zst.textContent=`.dv .media img.zi{cursor:zoom-in}.zh{color:#b9cde3;font-size:13px;margin:0}
+#zoom{position:fixed;inset:0;z-index:2147483000;background:#050c18f2;display:none;overflow:auto;touch-action:pan-x pan-y pinch-zoom}
+#zoom.on{display:block}#zoom img{display:block;margin:auto;max-width:none;cursor:zoom-out;transition:width .15s}
+#zoom .zb{position:fixed;top:12px;inset-inline-end:12px;display:flex;gap:8px;z-index:2}
+#zoom .zb button{width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#13294b;font-size:24px;font-weight:800;cursor:pointer;box-shadow:0 4px 14px #0008}`;document.head.appendChild(zst);
+document.body.insertAdjacentHTML('beforeend','<div id="zoom" dir="ltr" role="dialog" aria-label="تكبير الصورة"><div class="zb"><button id="zin" aria-label="تكبير">+</button><button id="zout" aria-label="تصغير">−</button><button id="zx" aria-label="إغلاق">×</button></div><img id="zimg" alt=""></div>');
+const zoom=document.getElementById('zoom'),zimg=document.getElementById('zimg');let zw=1;
+const zset=()=>{zimg.style.width=Math.round(zw*Math.min(innerWidth,zimg.naturalWidth||innerWidth))+'px'};
+function zopen(src){zimg.onload=()=>{zw=1.6;zset();requestAnimationFrame(()=>{zoom.scrollLeft=(zoom.scrollWidth-zoom.clientWidth)/2;zoom.scrollTop=0})};zimg.src=src;zoom.classList.add('on');if(dlg.open)dlg.close();zoom.dataset.back=src}
+dm.addEventListener('click',e=>{const im=e.target.closest('img.zi');if(im){e.stopPropagation();zopen(im.src)}});
+document.getElementById('zin').onclick=()=>{zw=Math.min(zw*1.4,5);zset()};
+document.getElementById('zout').onclick=()=>{zw=Math.max(zw/1.4,.5);zset()};
+const zclose=()=>{zoom.classList.remove('on');zimg.removeAttribute('src');if(lastK)openK(lastK)};
+document.getElementById('zx').onclick=zclose;zimg.addEventListener('click',zclose);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&zoom.classList.contains('on'))zclose()});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){e.preventDefault();openK(b.dataset.k)}});
 const closeD=()=>{dlg.close()};
 document.getElementById('x').addEventListener('click',closeD);
 dlg.addEventListener('click',e=>{if(e.target===dlg)closeD()});
 dlg.addEventListener('close',()=>{const v=dm.querySelector('video');if(v)v.pause();dm.innerHTML=''});
-addEventListener('claude:export',e=>{const rows=[];LABS.forEach((l,i)=>l.p.forEach(p=>rows.push({'القسم':'المختبر '+ORD[i],'العنوان':p[1],'النوع':p[2],'النص':p[3],'السفير':p[0][0]==='j'?Y:A,'الطلاب':G[p[0]].join('، ')})));IND.forEach(r=>rows.push({'القسم':'المنتجات الفردية','العنوان':r[4],'النوع':r[5],'النص':r[6],'السفير':r[3],'الطلاب':r[2]}));e.detail.setRows('main',rows)});
-window.GAL={Y,A,G,LABS,ORD,IND,NOM,esc,pad,ifile,REG,GN,groupOf,openK};
+addEventListener('claude:export',e=>{const rows=[];LABS.forEach((l,i)=>l.p.forEach(p=>rows.push({'القسم':'مختبر القراءة '+labNo(i,p[0]),'العنوان':p[1],'النوع':p[2],'النص':p[3],'السفير':p[0][0]==='j'?Y:A,'الطلاب':G[p[0]].join('، ')})));IND.forEach(r=>rows.push({'القسم':'المنتجات الفردية','العنوان':r[4],'النوع':r[5],'النص':r[6],'السفير':r[3],'الطلاب':r[2]}));e.detail.setRows('main',rows)});
+window.GAL={Y,A,G,LABS,ORD,IND,NOM,IDEAS,labNo,esc,pad,ifile,REG,GN,groupOf,openK};
 })();
