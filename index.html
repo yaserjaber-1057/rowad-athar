@@ -44,7 +44,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 <header class="top">
  <div class="sponsors"><div class="wrap"><img class="own" src="img/rowad.png" alt="مبادرة رواد القراءة"><img class="own" src="img/jeel.png" alt="مدارس جيل القرآن الأهلية"><span class="sep"></span><img class="pt" src="img/partners.png" alt="شعارات الجهات المانحة والراعية للبرنامج"></div></div>
  <div class="bar"><div class="wrap"><b>سفراء القراءة.. وحصاد الأثر</b>
- <nav aria-label="أقسام الصفحة"><a href="#masira">مسيرة السفيرين</a><a href="#ambassadors">السفيران</a><a href="#nominated">المرشّحة</a><a href="#labs">المختبرات الاثنا عشر</a><a href="#individual">المنتجات الفردية</a></nav></div></div>
+ <nav aria-label="أقسام الصفحة"><a href="#ambassadors">السفيران</a><a href="#nominated">المرشّحة</a><a href="#labs">المختبرات الاثنا عشر</a><a href="#individual">المنتجات الفردية</a><a href="#masira">مسيرة السفيرين</a></nav></div></div>
 </header>
 
 <style>
@@ -99,15 +99,6 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
 @media(max-width:860px){.ambs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:420px){.amb-c .nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<style>
-.mvid{position:relative;border-radius:22px;overflow:hidden;background:#0A2E52;box-shadow:0 14px 40px #13294b33;aspect-ratio:16/9}
-.mvid video{display:block;width:100%;height:100%;object-fit:contain;background:#0A2E52}
-</style>
-<section id="masira" class="band"><div class="wrap">
- <div class="sec-h"><div><h2>مسيرة السفيرين</h2><p>من الانطلاقة في ١٨ نوفمبر إلى يوم التكريم في ٢٩ ديسمبر: المتابعة والتحفيز وبناء منتجات الأثر مع الطلاب، في دقيقتين.</p></div></div>
- <div class="mvid"><video controls preload="metadata" playsinline poster="img/masira-poster.jpg"><source src="vid/masira-safeerayn.mp4" type="video/mp4"></video></div>
-</div></section>
-
 <section id="ambassadors" class="band"><div class="wrap">
  <div class="sec-h"><div><h2>سفيرا القراءة</h2><p>لكل سفير ثلاث مجموعات من الطلاب، وستة مختبرات قراءة مستقلة بنصّين في كل مختبر، ومنتجات أثر جماعية وفردية.</p></div></div>
  <div class="ambs" id="ambs"></div>
@@ -217,6 +208,16 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offse
  <p class="count" id="count"></p>
  <div class="grid" id="igrid"></div>
 </div></section>
+<style>
+.mvid{position:relative;border-radius:22px;overflow:hidden;background:#0A2E52;box-shadow:0 14px 40px #13294b33;aspect-ratio:16/9}
+.mvid video{display:block;width:100%;height:100%;object-fit:contain;background:#0A2E52}
+</style>
+<section id="masira" class="band"><div class="wrap">
+ <div class="sec-h"><div><h2>مسيرة السفيرين</h2><p>من الانطلاقة في ١٨ نوفمبر إلى يوم التكريم في ٢٩ ديسمبر: المتابعة والتحفيز وبناء منتجات الأثر مع الطلاب، في دقيقتين.</p></div></div>
+ <div class="mvid"><video controls preload="metadata" playsinline poster="img/masira-poster.jpg"><source src="vid/masira-safeerayn.mp4" type="video/mp4"></video></div>
+</div></section>
+
+
 
 <style>
 footer{background:var(--deep);color:#b9cde3;padding-block:28px;font-size:15px;text-align:center}
